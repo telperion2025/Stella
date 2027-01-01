@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Plain-text search and replace (Version 1: no regular expressions)."""
 
 

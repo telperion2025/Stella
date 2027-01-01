@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Drive stella in a pseudo-terminal and verify end-to-end behaviour."""
 import fcntl
 import os

@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Scrollable, in-session help system (F1 or Ctrl-K H)."""
 
 from pathlib import Path

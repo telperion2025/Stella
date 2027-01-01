@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Editor command processing: WordStar mode, vi modes, and the main loop."""
 
 import curses

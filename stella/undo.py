@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Multi-level undo/redo history based on a command history stack.
 
 Each entry records one edit as ``(pos, deleted, inserted)``: applying the

@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Unified selection model used by WordStar blocks, vi visual mode,
 keyboard selection and mouse selection.
 

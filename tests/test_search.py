@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 import unittest
 
 from stella.search import SearchState, find_all, replace_all, replace_one

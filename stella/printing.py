@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """PostScript generation, printing via lpr, and PDF generation via ps2pdf.
 
 Pipeline (per the WSX specification)::
