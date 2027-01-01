@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Gap buffer text storage for Stella.
 
 The buffer keeps the document as two contiguous strings, ``_left`` and

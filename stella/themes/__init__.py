@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Colour themes for Stella.
 
 Each theme maps a UI element to a ``(foreground, background)`` curses colour

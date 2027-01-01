@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Curses screen layer: colours, key/mouse input, and rendering."""
 
 import curses

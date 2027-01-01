@@ -81,3 +81,7 @@ python -m unittest discover -s tests -v   # unit tests (buffer, search, undo, ..
 python3 tests/pty_smoke.py                # end-to-end smoke test driving the real
                                           # curses UI through a pseudo-terminal
 ```
+
+## Licence
+
+Copyright (c) 2026 Andrew Christison, under the MIT licence: see [LICENSE](LICENSE).

@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Configuration file handling for Stella.
 
 Configuration is read from ``~/.stellarc`` when present, falling back to

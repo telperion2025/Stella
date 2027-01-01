@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Clipboard handling: always-available internal clipboard plus optional
 system clipboard integration via xclip / xsel / wl-copy (Linux) or
 pbcopy / pbpaste (macOS)."""

@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Andrew Christison. MIT licence, see LICENSE.
 """Keymap dispatch tests for stella.commands using a fake screen.
 
 Covers the WordStar and vi key handling that the PTY smoke tests only
